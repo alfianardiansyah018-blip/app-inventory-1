@@ -1,0 +1,87 @@
+<resources>
+    <string name="app_name">StockVault</string>
+
+    <!-- Navigation -->
+    <string name="nav_inventory">Inventory</string>
+    <string name="nav_daily_report">Daily Report</string>
+
+    <!-- Inventory Screen -->
+    <string name="inventory_title">StockVault</string>
+    <string name="inventory_subtitle">Offline Inventory Control</string>
+    <string name="search_hint">Search name, SKU, or category…</string>
+    <string name="cd_clear_search">Clear search</string>
+    <string name="cd_search_icon">Search inventory</string>
+    <string name="add_item">Add Item</string>
+    <string name="load_sample_data">Load Sample Stock</string>
+    <string name="empty_inventory_title">Your vault is ready</string>
+    <string name="empty_inventory_subtitle">Add your first item with a SKU and minimum threshold, or load sample stock to explore.</string>
+    <string name="empty_search_title">No matching items</string>
+    <string name="empty_search_subtitle">Try another name, SKU code, or clear active status filters.</string>
+
+    <!-- Filters & Status -->
+    <string name="filter_all">All</string>
+    <string name="filter_low_stock">Low Stock</string>
+    <string name="filter_out_of_stock">Out of Stock</string>
+    <string name="status_in_stock">In Stock</string>
+    <string name="status_low_stock">Low Stock</string>
+    <string name="status_out_of_stock">Out of Stock</string>
+
+    <!-- KPI Cards -->
+    <string name="kpi_total_skus">Active SKUs</string>
+    <string name="kpi_total_units">Total Units</string>
+    <string name="kpi_low_stock">Alerts</string>
+
+    <!-- Item Detail & CRUD -->
+    <string name="detail_title">Item Details</string>
+    <string name="cd_navigate_back">Navigate back</string>
+    <string name="cd_edit_item">Edit item</string>
+    <string name="cd_delete_item">Delete item</string>
+    <string name="cd_increase_stock">Increase stock</string>
+    <string name="cd_decrease_stock">Decrease stock</string>
+    <string name="action_stock_in">Stock In</string>
+    <string name="action_stock_out">Stock Out</string>
+    <string name="action_edit">Edit</string>
+    <string name="action_delete">Delete</string>
+    <string name="action_save">Save Item</string>
+    <string name="action_update">Update Item</string>
+    <string name="action_cancel">Cancel</string>
+    <string name="action_confirm">Confirm</string>
+    <string name="form_title_create">New Inventory Item</string>
+    <string name="form_title_edit">Edit Inventory Item</string>
+    <string name="field_name_label">Item Name</string>
+    <string name="field_sku_label">SKU Code</string>
+    <string name="field_category_label">Category</string>
+    <string name="field_unit_label">Unit (e.g. pcs, box, kg)</string>
+    <string name="field_quantity_label">Current Stock</string>
+    <string name="field_min_threshold_label">Minimum Threshold</string>
+    <string name="field_notes_label">Location / Notes (Optional)</string>
+    <string name="error_name_required">Item name is required</string>
+    <string name="error_sku_required">SKU code is required</string>
+    <string name="error_sku_duplicate">SKU already exists in inventory</string>
+    <string name="error_quantity_invalid">Enter a valid non-negative number</string>
+    <string name="delete_dialog_title">Delete Item?</string>
+    <string name="delete_dialog_message">Remove %1$s (%2$s) from inventory? Historical daily logs will remain intact.</string>
+    <string name="item_history_title">Movement History</string>
+    <string name="item_history_empty">No stock movements recorded yet.</string>
+
+    <!-- Quick Adjust Sheet -->
+    <string name="adjust_sheet_title">Record Stock Movement</string>
+    <string name="adjust_quantity_label">Quantity</string>
+    <string name="adjust_note_label">Reason / Reference (Optional)</string>
+    <string name="error_insufficient_stock">Cannot deduct more than current stock (%1$d)</string>
+
+    <!-- Daily Report -->
+    <string name="report_title">Daily Stock Report</string>
+    <string name="report_subtitle">Daily inflow, outflow &amp; restock alerts</string>
+    <string name="report_stock_in">Stock In</string>
+    <string name="report_stock_out">Stock Out</string>
+    <string name="report_net_change">Net Change</string>
+    <string name="report_7day_title">7-Day Stock Activity</string>
+    <string name="report_alerts_title">Restock Needed</string>
+    <string name="report_alerts_clear">All items are above minimum thresholds.</string>
+    <string name="report_ledger_title">Daily Movement Ledger</string>
+    <string name="report_ledger_empty">No stock movements logged on this date.</string>
+    <string name="cd_previous_day">Previous day</string>
+    <string name="cd_next_day">Next day</string>
+    <string name="label_today">Today</string>
+</resources>
